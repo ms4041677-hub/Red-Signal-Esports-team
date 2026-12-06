@@ -1,0 +1,1 @@
+const {clearCookie}=require('./_github');module.exports=async(req,res)=>{clearCookie(res);res.status(200).json({ok:true})};
